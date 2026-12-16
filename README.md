@@ -199,6 +199,6 @@ Os artigos não testam Pokémon, então rodamos os dois baselines também no **C
 5. Rode de novo a seção 10 do 02.
 
 **Divisão das contribuições:**
-- **[Integrante A]:** dados, frases, LoRA, ViT × RN50 e mapas de calor.
-- **[Integrante B]:** baselines, reprodutibilidade e código de avaliação.
+- **Ana Paula:** dados, frases, LoRA, ViT × RN50 e mapas de calor.
+- **Otavio:** baselines, reprodutibilidade e código de avaliação.
 - **Juntas:** descrições de teste, análise e slides.
